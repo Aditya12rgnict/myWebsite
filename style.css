@@ -1,0 +1,204 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f7fb;
+    color: #333;
+}
+
+/* Navbar */
+header {
+    background: #142d4e;
+    padding: 18px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: white;
+    font-size: 28px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav ul li a:hover {
+    color: #38bdf8;
+}
+
+/* Home Hero */
+.hero {
+    min-height: 400px;
+    background: linear-gradient(120deg, #142d4e, #2878b5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 50px 20px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #38bdf8;
+    color: #142d4e;
+    padding: 13px 28px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* Courses */
+.courses {
+    padding: 55px 8%;
+    text-align: center;
+}
+
+.courses h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.container {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+}
+
+.card {
+    background: white;
+    padding: 35px 20px;
+    border-radius: 10px;
+    flex: 1;
+    box-shadow: 0 3px 12px #00000015;
+}
+
+.card h3 {
+    color: #2878b5;
+    margin-bottom: 15px;
+}
+
+/* Inner Pages */
+.page-banner {
+    background: #2878b5;
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.page-banner h1 {
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+.about {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 30px;
+    background: white;
+    line-height: 1.8;
+    border-radius: 10px;
+}
+
+.about h2 {
+    color: #2878b5;
+    margin: 20px 0 10px;
+}
+
+/* Contact */
+.contact {
+    max-width: 550px;
+    margin: 40px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 10px;
+}
+
+.contact h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+form textarea {
+    height: 120px;
+}
+
+form button {
+    background: #2878b5;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Footer */
+footer {
+    background: #142d4e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* Responsive */
+@media (max-width: 650px) {
+    nav {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .container {
+        flex-direction: column;
+    }
+
+    .about,
+    .contact {
+        margin: 25px 15px;
+    }
+}
